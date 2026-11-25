@@ -1,0 +1,25 @@
+-- Example design for the fuse-map examples: an 8-bit counter with enable and asynchronous clear,
+-- a parity output, a comparator, and a 4-bit tri-state bus.  MAX+PLUS II 10.2, AHDL.
+SUBDESIGN top
+(
+	clk, clrn, en, oen, k[3..0] : INPUT;
+	cnt[7..0], par, eq, bus[3..0] : OUTPUT;
+)
+VARIABLE
+	c[7..0] : DFF;
+	t[3..0] : TRI;
+BEGIN
+	c[].clk = clk;
+	c[].clrn = clrn;
+	IF en THEN
+		c[].d = c[].q + 1;
+	ELSE
+		c[].d = c[].q;
+	END IF;
+	cnt[] = c[].q;
+	par = c0 $ c1 $ c2 $ c3 $ c4 $ c5 $ c6 $ c7;
+	eq = (c[3..0].q == k[]);
+	t[].in = c[7..4].q;
+	t[].oe = !oen;
+	bus[] = t[].out;
+END;

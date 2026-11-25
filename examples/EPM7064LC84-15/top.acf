@@ -1,0 +1,7 @@
+CHIP "top"
+BEGIN
+	DEVICE = EPM7064LC84-15;
+	|clk : INPUT_PIN = 83;
+	|clrn : INPUT_PIN = 1;
+	|oen : INPUT_PIN = 84;
+END;

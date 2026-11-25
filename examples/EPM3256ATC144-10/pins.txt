@@ -1,0 +1,23 @@
+# signal  package pin, as Quartus placed them
+bus[0] 5
+bus[1] 2
+bus[2] 143
+bus[3] 141
+clk 125
+clrn 127
+cnt[0] 9
+cnt[1] 8
+cnt[2] 7
+cnt[3] 6
+cnt[4] 36
+cnt[5] 1
+cnt[6] 142
+cnt[7] 140
+en 97
+eq 10
+k[0] 72
+k[1] 81
+k[2] 113
+k[3] 65
+oe 126
+par 139

@@ -1,0 +1,23 @@
+# signal  package pin, as MAX+PLUS II 10.2 placed them
+bus[0] 80
+bus[1] 75
+bus[2] 77
+bus[3] 76
+clk 83
+clrn 1
+cnt[0] 60
+cnt[1] 58
+cnt[2] 57
+cnt[3] 61
+cnt[4] 70
+cnt[5] 71
+cnt[6] 69
+cnt[7] 73
+en 16
+eq 64
+k[0] 11
+k[1] 12
+k[2] 14
+k[3] 15
+oen 84
+par 74

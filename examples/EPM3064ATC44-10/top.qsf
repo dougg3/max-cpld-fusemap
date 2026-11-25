@@ -1,0 +1,4 @@
+set_global_assignment -name FAMILY "MAX3000A"
+set_global_assignment -name DEVICE EPM3064ATC44-10
+set_global_assignment -name TOP_LEVEL_ENTITY top
+set_global_assignment -name VERILOG_FILE top.v
